@@ -1,5 +1,9 @@
 <h1 align="center">Hi there, I'm Rohan Singh 👋</h1>
 
+<picture>  <source    media="(prefers-color-scheme: dark)"    srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg"  />  <source    media="(prefers-color-scheme: light)"    srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg"  />  <img    alt="github contribution grid snake animation"    src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg"  /></picture>
+
+
+
 <p align="center">
   <b>B.Tech CSE (Data Science) @ ITER, SOA University</b><br/>
   Machine Learning Intern @ Celebal Technologies &nbsp;|&nbsp; AI/ML Enthusiast
@@ -15,7 +19,7 @@
 </p>
 
 ---
-<picture>  <source    media="(prefers-color-scheme: dark)"    srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg"  />  <source    media="(prefers-color-scheme: light)"    srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg"  />  <img    alt="github contribution grid snake animation"    src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg"  /></picture>
+
 ## 🙋‍♂️ About Me
 
 - 🎓 **B.Tech CSE (Data Science)** student at **ITER, SOA University**, Bhubaneswar
